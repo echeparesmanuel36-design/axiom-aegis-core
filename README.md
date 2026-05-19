@@ -121,7 +121,8 @@ To compile Axiom Aegis directly for safety-critical embed architectures (such as
 1. Install the bare-metal target profile:
 ```bash
 rustup target add aarch64-unknown-none-softfloat
-
+```
+```bash
 cargo build --release --target aarch64-unknown-none-softfloat
 ```
 
