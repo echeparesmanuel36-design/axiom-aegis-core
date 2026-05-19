@@ -124,6 +124,19 @@ rustup target add aarch64-unknown-none-softfloat
 
 cargo build --release --target aarch64-unknown-none-softfloat
 ```
-Disclaimer & Mission Scope
-​Axiom Aegis is designed exclusively as high-integrity system core components for next-generation sovereign defense arrays and autonomous aerospace operations.
-​Developed by Axiom Systems. Engineering the future of global deterministic infrastructure. 🌐🛡️
+
+## 🛡️ SYSTEM INTELLECTUAL PROPERTY
+
+The operational implementation cores—specifically the recursive prompt parsing models, deep network scraping heuristics, and memory optimization loops—are locked under secure enterprise layers. This open-source repository serves strictly as the verification chassis and logical architectural blueprint.
+
+* **Chief Architect:** Manuel Echepares
+* **Corporate Entity:** Axiom Systems
+* **Verification Profile X:** [echepares269651](https://x.com/echepares269651)
+* **Production Context:** `manuelecheparesvalderrama@gmail.com`
+
+> *The Code belongs to the Engineer. The Architecture controls the Machine. The Glass is just your viewport.*
+
+---
+---
+
+**⚠️ NOTICE TO SYSTEM INTEGRATORS & INSTITUTIONAL OPERATORS:** **The architectural framework detailed above serves as concrete mathematical proof of deterministic multi-agent orchestration viability within low-level environments. The core engine layout is fully mapped and operational. However, to initiate absolute autonomous execution, state-space vector memory, and custom tool binding deployables within your organization's infrastructure, direct contact must be established with the Chief Architect for private deployment licensing and custom binary compilation. Reach out via official channels on 𝕏 to schedule a technical evaluation.**
